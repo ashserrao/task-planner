@@ -24,4 +24,5 @@
 - v2.0.12 README rewritten with full project documentation (setup, architecture, backend, task model, design system)
 - v2.0.13 admin and demo roles: demo account uses dummy JSON data stored for the session only, no Google API access, no Calendar sync, and no access to nec-doc and dev-res-admin; hidden admin account for real data
 - v2.0.14 duplicate task option (card menu and edit form); description and notes saved in separate sheet columns ("task notes")
-- v2.0.15 recurring tasks (daily, weekly, monthly) with repeat-until date; delete all tasks in a recurring series; Apps Script createSeries and deleteSeries actions
+- v2.0.15 recurring tasks (daily, weekly, monthly) with repeat-until date; delete all tasks in a recurring series; Apps Script createSeries and deleteSeries actions.
+- v2.0.16 corrupted logo fix
